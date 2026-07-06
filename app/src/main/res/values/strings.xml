@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">S69558671</string>
+    <string name="app_title">Split the Bill</string>
+    <string name="bill_screen_title">Enter Bill Details</string>
+    <string name="hint_bill_amount">Bill amount (R)</string>
+    <string name="hint_num_people">Number of people</string>
+    <string name="lbl_service_quality">Quality of service</string>
+    <string name="btn_continue">Split the Bill</string>
+    <string name="btn_calculate">Calculate</string>
+    <string name="btn_exit">Exit</string>
+
+    <string-array name="service_levels">
+        <item>Excellent</item>
+        <item>Average</item>
+        <item>Poor</item>
+    </string-array>
+</resources>
